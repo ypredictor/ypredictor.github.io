@@ -1,4 +1,4 @@
-const APP_VERSION="1.1.1+2612030321-56b1c193";
+const APP_VERSION="1.1.1+2612050321-8676d5bd";
 const CACHE='pred-cache-v3';
 const ASSETS=['index.html','corpus.gz','manifest.webmanifest','version.json','predictor-tree.json.gz'];
 const PASSTHRU=/\/(sitemap\.xml|robots\.txt|google[0-9a-f]+\.html)$/;
